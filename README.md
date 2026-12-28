@@ -47,8 +47,4 @@ The first start is slower: Amadeus prepares Mathlib once, 5 to 8 minutes on this
 
 Lean v4.37.0 and a built Mathlib for it. Amadeus looks for them on the computer by itself, but does not download them yet.
 
-Made with [Lean 4](https://github.com/leanprover/lean4), [raylib](https://github.com/raysan5/raylib), [nanosvg](https://github.com/memononen/nanosvg), [stb](https://github.com/nothings/stb), [Inter](https://github.com/rsms/inter), [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), [Latin Modern Math](https://www.gust.org.pl/projects/e-foundry/lm-math) and [Lucide](https://github.com/lucide-icons/lucide). Their licenses are in [LICENSES.txt](LICENSES.txt).
-
-Logo based on a [photo of the Helios statue](https://commons.wikimedia.org/wiki/File:Helios,_Main_figure_(Johannes_Benk)_at_the_Naturhistorisches_Museum,_Wien-9958.jpg) by Hubertl / Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-
 Only builds are here, the source is private.
