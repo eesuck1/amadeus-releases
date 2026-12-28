@@ -468,3 +468,17 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+==============================================================================
+The logo and the icon of Amadeus
+https://commons.wikimedia.org/wiki/File:Helios,_Main_figure_(Johannes_Benk)_at_the_Naturhistorisches_Museum,_Wien-9958.jpg
+==============================================================================
+
+Logo based on a photo of the Helios statue by Hubertl.
+
+Photo: "Helios, Main figure (Johannes Benk) at the Naturhistorisches Museum,
+Wien-9958", (c) Hubertl / Wikimedia Commons, CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes: the figure is cut out, turned into flat shapes of a few colours and
+placed on a dark background. The logo and the icon are under CC BY-SA 4.0 too.
